@@ -94,3 +94,4 @@ docker run --rm -p 8080:8080 ghcr.io/<lowercase-owner>/<lowercase-repository>:la
 
 Replace the owner and repository placeholders with your GitHub account or organisation and repository names. The first published package may be private by default; change its visibility in the package settings if you want others to pull it without authentication.
 # jsonplaceholder-mvc-kotlin-
+# jsonplaceholder-mvc-kotlin-

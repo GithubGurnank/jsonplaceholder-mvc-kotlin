@@ -10,3 +10,4 @@ service:
   port: 3001
 
 containerPort: 8080
+
